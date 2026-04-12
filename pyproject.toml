@@ -8,6 +8,7 @@ dependencies = [
     "langchain>=1.2.15",
     "langchain-community>=0.4.1",
     "langchain-openai>=1.1.12",
+    "langfuse>=4.2.0",
     "matplotlib>=3.10.8",
     "numpy>=2.4.4",
     "openai>=1",
